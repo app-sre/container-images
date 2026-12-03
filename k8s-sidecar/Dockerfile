@@ -1,7 +1,7 @@
 ARG SIDECAR_TAG=1.30.11
 # git rev-parse refs/tags/${SIDECAR_TAG} on https://github.com/kiwigrid/k8s-sidecar
 ARG SIDECAR_COMMIT_SHA=abcd49b72c42e36dd70483ae540d498449fcaefc
-ARG PYTHON_TAG=3.14
+ARG PYTHON_TAG=3.14.9
 FROM registry.access.redhat.com/hi/python:${PYTHON_TAG}-fips-builder AS builder
 ARG SIDECAR_COMMIT_SHA
 USER root
