@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi8/go-toolset:1.26.10-1793808960@sha256:1a0bd73ea52b93dffbd0175726a9cdcfa3f83ce374e9bee455303ecfd12897ba as builder
+FROM registry.access.redhat.com/ubi8/go-toolset:1.26.11-1796321838@sha256:4fd84734f381a47f1dfdd3c349a5a369bc9cc4382d341b20b2f2a1b60af2a68f as builder
 ENV GOPATH=/go/
 ENV GO111MODULE=on
 USER root
@@ -9,7 +9,7 @@ RUN git checkout d43cbab62126d543e8e789f6374d9e745693cce2
 # run just build and skip all other steps because the linter needs to much memory
 RUN make build
 
-FROM registry.access.redhat.com/ubi8-minimal:8.10-1793860563@sha256:7c5f7ae1bcad8d2ebbc364bb8f62c76f50e5666062a65a5cc969d9d1e54ce0d8
+FROM registry.access.redhat.com/ubi8-minimal:8.10-1796230907@sha256:fce9262f5667a34fe42c72ccd0489f6b36c4870a19e0a54b90ec25d11e44e36a
 LABEL konflux.additional-tags=1.0.1
 RUN microdnf update -y \
     && rm -rf /var/cache/yum \
