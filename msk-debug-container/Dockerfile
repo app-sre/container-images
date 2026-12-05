@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/openjdk-21@sha256:c8fcb7571677a9f6f1f2f3325c9765103ecc2834ff13ce20eb5ee6d1088f7e12
+FROM registry.access.redhat.com/ubi9/openjdk-21@sha256:162d1e84527f54ac915ad03cc699de7e4b5f0c490e3ed6956615d0e9034dcb47
 # Konflux rebuild trigger (APPSRE-14854/APPSRE-14895): no functional change.
 ARG KAFKA_VERSION
 ARG KAFKA_VERSION_PATCH
