@@ -10,7 +10,7 @@ RUN git checkout d43cbab62126d543e8e789f6374d9e745693cce2
 RUN make build
 
 FROM registry.access.redhat.com/ubi8-minimal:8.10-1793860563@sha256:7c5f7ae1bcad8d2ebbc364bb8f62c76f50e5666062a65a5cc969d9d1e54ce0d8
-LABEL konflux.additional-tags=1.0.1
+LABEL konflux.additional-tags=1.0.2
 RUN microdnf update -y \
     && rm -rf /var/cache/yum \
     && microdnf install ca-certificates
