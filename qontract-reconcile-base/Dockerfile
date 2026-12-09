@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi10/ubi@sha256:63cb75cb0df7775e722843be050ed2cbd8dd8871d15dfd759b8c5014a42f62f0 AS downloader
+FROM registry.access.redhat.com/ubi10/ubi@sha256:7985bb8dd16479e7661f067fc612559d9043e7d49febae2298c94929fd305be8 AS downloader
 
 RUN dnf -y install unzip glibc-langpack-en
 
@@ -76,7 +76,7 @@ RUN curl -sfL https://github.com/prometheus/alertmanager/releases/download/v${AL
 
 COPY --from=ghcr.io/slok/sloth:v0.16.0@sha256:f0f0075b0d45c1cf684e92947508cc1d5bf573925f785f803a439b2306c8b9a5 /usr/local/bin/sloth /usr/local/bin/sloth
 
-FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:6e0952caf3f8d2d658cef215d204192dae3052bee7232c1857d3981fb8ca80c2 AS prod
+FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:0f4a6743b4ca474d54df15b37aaffa760b0f856ad44cb44d97759940c8cc1c8f AS prod
 
 LABEL konflux.additional-tags=2.2.1
 

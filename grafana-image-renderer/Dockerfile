@@ -41,7 +41,7 @@ RUN dnf install -y wget unzip && \
     mv /opt/chrome-headless-shell-linux64 /opt/chrome
 
 # Runtime stage - UBI9 minimal
-FROM registry.access.redhat.com/ubi9-minimal@sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+FROM registry.access.redhat.com/ubi9-minimal@sha256:d529488be6796da23a6957df54c1ba7319372de0b1e35f941626998ccdbcfa2b
 
 ARG GIR_VERSION
 ARG CHROME_VERSION
