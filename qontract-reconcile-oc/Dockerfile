@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/ubi:9.8-1794186345@sha256:87f66688da4e206d5a1877088626c542288a5ccd97898cf363b588d57817e6be
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1796882340@sha256:b53a088876cc7b894a4facb45f9e9833bd13f33c017208932ad24d263314c7b9
 LABEL konflux.additional-tags=1.0.3
 
 WORKDIR /work
