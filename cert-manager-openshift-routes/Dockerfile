@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips@sha256:727edca2d13cec285f3556a3aa6be36c2fc0ca7825cc2aa0ced3c6fc16fa027a
+FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips@sha256:9df4ea446bca838eee1e6404ecac12c1824c0a2f1945aaf6f5b720f2188339b0
 LABEL maintainer="cert-manager Authors <cert-manager-dev@googlegroups.com>"
 
 COPY --from=ghcr.io/cert-manager/cert-manager-openshift-routes:v0.12.0@sha256:74d1ac30480ba6a37045124cbcfc439cd8a208a4a15857698bd862c300fc2121 /ko-app/cmd /ko-app/cmd
