@@ -17,7 +17,7 @@ RUN CGO_ENABLED=0 \
         -X github.com/stakater/Reloader/pkg/common.Edition=oss" \
       -installsuffix 'static' -mod=mod -a -o manager ./
 
-FROM registry.access.redhat.com/ubi9-minimal@sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+FROM registry.access.redhat.com/ubi9-minimal@sha256:969c614c9128a36df6652a1b2a4e8cd20f3bb8ee0e95b4a2942389d374e82d74
 ARG RELOADER_VERSION
 LABEL konflux.additional-tags=${RELOADER_VERSION}
 WORKDIR /

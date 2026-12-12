@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/openjdk:25.0.5-fips@sha256:5f3650b59ea2016bbf6408ecb7803e69819eeb3f38eb09820e71bdc5db29094b
+FROM registry.access.redhat.com/hi/openjdk:25.0.5-fips@sha256:9695290a3baebd64785e421cf16b4c93cc232c09cd75c3c76f6b4c665aca0a03
 LABEL maintainer="The Prometheus Authors <prometheus-developers@googlegroups.com>"
 EXPOSE 9106
 
