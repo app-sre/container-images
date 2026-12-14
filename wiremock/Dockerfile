@@ -1,5 +1,5 @@
 # Rebuild to refresh signatures and attestations for Conforma (#338).
-FROM registry.access.redhat.com/ubi9/openjdk-21-runtime:1.24-3.1793323798@sha256:cfa544effa28c5c57197a4c9d460812e70efc0965e6f518e1c2e787ff3cb9335
+FROM registry.access.redhat.com/ubi9/openjdk-21-runtime:1.24-6@sha256:1b6aaa0c6a87d0edf75abdb4f57f52d49b3cd2a82bc23578323bec3c51aac1fe
 
 COPY LICENSE /licenses/LICENSE
 
