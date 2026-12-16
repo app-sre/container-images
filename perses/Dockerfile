@@ -1,7 +1,7 @@
 ARG PERSES_COMMIT=2e43ebde874433d471da134fa13e1e8693cf20e8
 ARG PERSES_VERSION=0.53.1
 
-FROM registry.access.redhat.com/ubi9/nodejs-22@sha256:3e992af3c9326c68aa20a10a92854b7c6ca132c18467f64ddc8cbb6aac976c1e AS source
+FROM registry.access.redhat.com/ubi9/nodejs-22@sha256:b50cd57b881e4be9b4015eaf19365fe1b970a06a97bda3ac238d0be978c04355 AS source
 ARG PERSES_COMMIT
 ARG PERSES_VERSION
 USER 0
@@ -49,7 +49,7 @@ RUN go build -tags strictfipsruntime \
     -ldflags "-s -w -X github.com/prometheus/common/version.Version=${PERSES_VERSION} -X github.com/prometheus/common/version.Revision=${PERSES_COMMIT}" \
     -o ./bin/percli ./cmd/percli
 
-FROM registry.access.redhat.com/ubi9-minimal@sha256:969c614c9128a36df6652a1b2a4e8cd20f3bb8ee0e95b4a2942389d374e82d74
+FROM registry.access.redhat.com/ubi9-minimal@sha256:1d62b1883cb801db5602de69e125bc565651709dd454556f13a722b731445820
 ARG PERSES_VERSION
 LABEL konflux.additional-tags=${PERSES_VERSION} \
       org.opencontainers.image.title="Perses with standalone UI" \
