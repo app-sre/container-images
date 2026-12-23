@@ -1,7 +1,7 @@
 ARG PERSES_COMMIT=2e43ebde874433d471da134fa13e1e8693cf20e8
 ARG PERSES_VERSION=0.53.1
 
-FROM registry.access.redhat.com/ubi9/nodejs-22@sha256:91a981b3e06080cd8affe1d1d976e2748b61a221c47849955fbb5723824d7c3c AS source
+FROM registry.access.redhat.com/ubi9/nodejs-22@sha256:282c30d2fbc87a7b9008aace44f530cdca391795b5c217360b5ad94437493cdd AS source
 ARG PERSES_COMMIT
 ARG PERSES_VERSION
 USER 0
@@ -24,7 +24,7 @@ RUN test -s app/dist/index.html && \
     grep -q '<script' app/dist/index.html && \
     test -n "$(find app/dist -type f -name '*.js' -print -quit)"
 
-FROM registry.access.redhat.com/ubi9/go-toolset@sha256:52315e9945ed5fb419d5f6325303373c4141277634a2791082fe4af52b437293 AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset@sha256:e4d929b06a0eb3388e3cd3ffa031f405e3c42426e1b04d3641dae07b89abd195 AS builder
 ARG PERSES_COMMIT
 ARG PERSES_VERSION
 USER 0
@@ -49,7 +49,7 @@ RUN go build -tags strictfipsruntime \
     -ldflags "-s -w -X github.com/prometheus/common/version.Version=${PERSES_VERSION} -X github.com/prometheus/common/version.Revision=${PERSES_COMMIT}" \
     -o ./bin/percli ./cmd/percli
 
-FROM registry.access.redhat.com/ubi9-minimal@sha256:47b58c9be571650bbf7007cd1a8249889cf72c0bfc2b01e62256284911d9d986
+FROM registry.access.redhat.com/ubi9-minimal@sha256:ef035740c07083958046691de352cf88de710866187d28116e9616afb55e8215
 ARG PERSES_VERSION
 LABEL konflux.additional-tags=${PERSES_VERSION} \
       org.opencontainers.image.title="Perses with standalone UI" \
