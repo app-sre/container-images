@@ -1,7 +1,7 @@
 # Konflux rebuild trigger (APPSRE-14854/APPSRE-14895): no functional change.
 ARG RELOADER_VERSION=v1.4.14
 
-FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1796920965@sha256:87df76b7a413e22ea68c47bf6543ad08137d8842eabfe8c35a40bd13fe59f2c2 as builder
+FROM registry.access.redhat.com/ubi9/go-toolset:9.9-1798007849@sha256:b330e355bcb9e53e7f9f0f37cab8d67367a7849a7138b6c840bd67840a733109 as builder
 ARG RELOADER_VERSION
 ENV GO111MODULE=on
 ENV GOTOOLCHAIN=go1.26.1
